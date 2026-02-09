@@ -712,6 +712,7 @@ We extend our gratitude to:
 - **PyTorch** - For deep learning capabilities
 - **OpenCV** - For computer vision tools
 - **Community** - For feedback and contributions
+- **Team Member** - For being a part for this project to get the result
 
 ---
 
